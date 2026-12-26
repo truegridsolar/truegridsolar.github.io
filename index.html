@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TrueGrid Solar &amp; Storage | Official Coming Soon</title>
+  <meta name="description" content="TrueGrid Solar &amp; Storage — Solar &amp; Electrical Trades Company. Official website coming soon.">
+  <link rel="canonical" href="https://truegridsolar.github.io/">
+  <link rel="icon" href="./logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="./">TrueGrid Solar &amp; Storage</a>
+      <div class="header-meta">
+        <span class="category">Solar &amp; Electrical Trades Company</span>
+        <span class="status">Official Coming Soon</span>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+    <section class="wrap hero" aria-labelledby="title">
+      <div>
+        <p class="eyebrow">Solar &amp; Electrical Trades Company</p>
+        <h1 id="title">TrueGrid Solar &amp; Storage</h1>
+        <p class="lead">Australian solar, battery storage and off-grid energy systems. Our full website is coming soon.</p>
+        <div class="actions">
+          <a class="button" href="#mailing-list">Join the Mailing List</a>
+          <a class="button secondary" href="#about">Discover TrueGrid Solar &amp; Storage</a>
+        </div>
+        <p class="abn">ABN 58 228 905 907</p>
+      </div>
+      <div class="logo-panel">
+        <img src="./logo.svg" alt="TrueGrid Solar &amp; Storage logo" width="380" height="204">
+      </div>
+    </section>
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Official Coming Soon</p>
+          <h2 id="about-title">Our Energy Focus</h2>
+          <p>TrueGrid Solar &amp; Storage is a solar and electrical trades company focused on Australian solar, battery storage and off-grid energy systems. This is our official placeholder website; service details will be shared here soon.</p>
+        </div>
+        <ul class="cards">
+          <li class="card"><p class="card-tag">Generate</p><h3>Solar</h3><p>Solar energy systems for Australia.</p></li>
+          <li class="card"><p class="card-tag">Store</p><h3>Battery Storage</h3><p>Battery systems that store energy for later use.</p></li>
+          <li class="card"><p class="card-tag">Go Independent</p><h3>Off-Grid Energy</h3><p>Off-grid energy systems for sites away from the grid.</p></li>
+        </ul>
+      </div>
+    </section>
+    <section class="wrap mail-wrap" id="mailing-list" aria-labelledby="mail-title">
+      <div class="mail">
+        <div>
+          <h2 id="mail-title">Join the Mailing List</h2>
+          <p>Sign up for news and updates from TrueGrid Solar &amp; Storage.</p>
+        </div>
+        <div>
+          <!--
+            MAILING LIST ENDPOINT: this form is a placeholder and does not send or store emails yet.
+            To start collecting live sign-ups, add ONE free form-service URL as the action (and method="post"), e.g.
+              Formspree:  <form ... action="https://formspree.io/f/YOUR_FORM_ID" method="post">
+              Buttondown: <form ... action="https://buttondown.com/api/emails/embed-subscribe/YOUR_USERNAME" method="post">
+              Mailchimp:  <form ... action="https://YOUR_DC.list-manage.com/subscribe/post?u=YOUR_U&amp;id=YOUR_LIST_ID" method="post">
+            The inline script only shows the placeholder message while the form has no action; once an action is set it submits normally.
+            Keep the email field name="email" for Formspree and Buttondown. For Mailchimp, change the email field name to "EMAIL".
+          -->
+          <form id="mailing-list-form" novalidate>
+            <label for="ml-email">Email address (required)</label>
+            <div class="form-row">
+              <input id="ml-email" name="email" type="email" required autocomplete="email" inputmode="email" placeholder="you@example.com" aria-describedby="ml-note ml-status">
+              <button class="button" type="submit">Join Mailing List</button>
+            </div>
+            <p class="form-note" id="ml-note">This is a placeholder form. Email addresses are not sent or stored yet.</p>
+            <p class="form-status" id="ml-status" role="status" aria-live="polite"></p>
+            <noscript><p class="form-note">Mailing list sign-ups are not available yet.</p></noscript>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">
+      <p>&copy; 2026 TrueGrid Solar &amp; Storage &middot; ABN 58 228 905 907</p>
+      <p><a href="https://southerncrosswrestling.github.io" target="_blank" rel="noopener">Official Sponsor of Southern Cross Wrestling</a></p>
+    </div>
+  </footer>
+  <script>
+  (function () {
+    "use strict";
+    var form = document.getElementById("mailing-list-form");
+    var input = document.getElementById("ml-email");
+    var status = document.getElementById("ml-status");
+    function show(message, ok) {
+      status.textContent = message;
+      status.className = "form-status " + (ok ? "ok" : "error");
+      input.setAttribute("aria-invalid", ok ? "false" : "true");
+    }
+    input.addEventListener("input", function () {
+      status.textContent = "";
+      status.className = "form-status";
+      input.removeAttribute("aria-invalid");
+    });
+    form.addEventListener("submit", function (e) {
+      var email = String(input.value || "").trim();
+      input.value = email;
+      if (!email) {
+        e.preventDefault();
+        show("Please enter your email address.", false);
+        input.focus();
+        return;
+      }
+      if (!input.validity.valid || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+        e.preventDefault();
+        show("Please enter a valid email address, like you@example.com.", false);
+        input.focus();
+        return;
+      }
+      var action = (form.getAttribute("action") || "").trim();
+      if (!action || action === "#") {
+        e.preventDefault();
+        show("Your email address is valid, but this is a placeholder form. Your email has not been sent or saved. Please check back when mailing list sign-ups open.", true);
+        form.reset();
+        input.removeAttribute("aria-invalid");
+      }
+    });
+  })();
+  </script>
+</body>
+</html>
