@@ -1,131 +1,294 @@
 <!DOCTYPE html>
 <html lang="en-AU">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>TrueGrid Solar &amp; Storage | Official Coming Soon</title>
-  <meta name="description" content="TrueGrid Solar &amp; Storage — Solar &amp; Electrical Trades Company. Official website coming soon.">
-  <link rel="canonical" href="https://truegridsolar.github.io/">
-  <link rel="icon" href="./logo.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="./styles.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TrueGrid Solar &amp; Storage | Melbourne Solar, Battery &amp; EV Quotes</title>
+<meta name="description" content="Instant indicative Melbourne solar, battery, EV charger and off-grid quotes from TrueGrid Solar &amp; Storage. Transparent pricing, 2027 rebate changes explained, installed by licensed REC &amp; SAA-accredited electricians.">
+<link rel="canonical" href="https://truegridsolar.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="TrueGrid Solar &amp; Storage">
+<meta property="og:title" content="TrueGrid Solar &amp; Storage | Melbourne Solar, Battery &amp; EV Quotes">
+<meta property="og:description" content="Instant indicative Melbourne solar, battery, EV charger and off-grid quotes from TrueGrid Solar &amp; Storage. Transparent pricing, 2027 rebate changes explained, installed by licensed REC &amp; SAA-accredited electricians.">
+<meta property="og:url" content="https://truegridsolar.github.io/">
+<meta property="og:image" content="https://truegridsolar.github.io/logo.svg">
+<meta property="og:locale" content="en_AU">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0f172a">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <a class="skip" href="#main">Skip to content</a>
-  <header class="site-header">
-    <div class="wrap">
-      <a class="brand" href="./">TrueGrid Solar &amp; Storage</a>
-      <div class="header-meta">
-        <span class="category">Solar &amp; Electrical Trades Company</span>
-        <span class="status">Official Coming Soon</span>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="logo.svg" alt="" width="40" height="22"><span>TrueGrid <em>Solar &amp; Storage</em></span></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu">☰</button>
+    <nav class="nav" id="site-nav" aria-label="Main">
+      <a class="cta" href="index.html#quote">Get a Quote</a>
+      <a href="calculator.html">Calculator</a>
+      <a href="melbourne-rebates.html">2027 Rebates</a>
+      <a href="installers.html">For Installers</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow">Melbourne · Victoria · ABN 58 228 905 907</p>
+      <h1>Honest solar, battery &amp; EV quotes for Melbourne homes</h1>
+      <p class="lead">TrueGrid Solar &amp; Storage matches your home to the right system and shows every surcharge up front. Basic roofs get our sharpest pricing; harder jobs are priced transparently.</p>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="#quote">Get an Instant Quote</a>
+        <a class="btn btn-outline" href="calculator.html">Try the Savings Calculator</a>
+      </div>
+      <ul class="hero-points">
+        <li>Itemised roof, storey, pitch, split and switchboard surcharges</li>
+        <li>Melbourne Zone 4 STC and battery rebate estimates, including the 1 Jan 2027 step-down</li>
+        <li>Installed and signed off by independent licensed Victorian REC &amp; SAA-accredited electricians</li>
+      </ul>
+    </div>
+    <div class="hero-card">
+      <h2 style="font-size:1.2rem">Indicative basic-roof packages</h2>
+      <div class="price-row"><span>6.6kW Tier 1 Solar</span><strong>$7,790 gross</strong></div>
+      <div class="price-row"><span>10kW Tier 1 Solar</span><strong>$11,390 gross</strong></div>
+      <div class="price-row"><span>10kW Solar + 13.5kWh Battery</span><strong>$24,990 gross</strong></div>
+      <div class="price-row"><span>13.2kW + 20kWh Off-Grid Kit</span><strong>$36,990 gross</strong></div>
+      <p class="small" style="margin:.8rem 0 0;color:#cbd5e1">Gross prices inc GST, before STC discounts. Indicative only, subject to photo/site verification and installation-date eligibility.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="quote" aria-labelledby="quote-title">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">4-step quote builder</p>
+      <h2 id="quote-title">Build your indicative quote</h2>
+      <p class="muted">Answer a few questions about your home. Your estimate updates as you go, and you'll get a reference number at the end.</p>
+    </div>
+    <div class="builder" id="builder-layout">
+      <form class="card" id="quote-form" novalidate>
+        <ol class="steps" aria-label="Quote steps">
+          <li data-step="1" class="active">1 · Goal &amp; property</li>
+          <li data-step="2">2 · Roof &amp; site</li>
+          <li data-step="3">3 · Add-ons &amp; photos</li>
+          <li data-step="4">4 · Contact</li>
+        </ol>
+
+        <div class="step-panel" data-step="1">
+          <fieldset class="choices five">
+            <legend>What are you looking for?</legend>
+            <label class="choice"><input type="radio" name="goal" value="solar" checked><span><b>Solar Only</b><small>Panels + inverter</small></span></label>
+            <label class="choice"><input type="radio" name="goal" value="solarbattery"><span><b>Solar + Battery</b><small>Generate and store</small></span></label>
+            <label class="choice"><input type="radio" name="goal" value="batteryaddon"><span><b>Battery Add-On</b><small>Add storage to existing solar</small></span></label>
+            <label class="choice"><input type="radio" name="goal" value="offgrid"><span><b>Off-Grid &amp; Rural Kit</b><small>Independent power</small></span></label>
+            <label class="choice"><input type="radio" name="goal" value="ev"><span><b>EV Charger Only</b><small>7kW <span data-pkg="ev7"></span> · 22kW <span data-pkg="ev22"></span></small></span></label>
+          </fieldset>
+          <div class="field-row two">
+            <div class="field"><label for="postcode">Postcode <span class="req">*</span></label><input type="text" id="postcode" name="postcode" inputmode="numeric" maxlength="4" autocomplete="postal-code" placeholder="e.g. 3030"><p class="error" id="postcode-error"></p></div>
+            <div class="field"><label for="suburb">Suburb / address <span class="req">*</span></label><input type="text" id="suburb" name="suburb" autocomplete="street-address" placeholder="e.g. Point Cook"><p class="error" id="suburb-error"></p></div>
+          </div>
+          <div class="field"><label for="bill">Average quarterly electricity bill ($)</label><input type="number" id="bill" name="bill" min="0" step="10" inputmode="decimal" placeholder="e.g. 550"><p class="hint">Helps us size the system. Leave blank for our standard recommendation.</p></div>
+          <fieldset class="choices two">
+            <legend>Electricity supply</legend>
+            <label class="choice"><input type="radio" name="phase" value="single" checked><span><b>Single-phase</b></span></label>
+            <label class="choice"><input type="radio" name="phase" value="three"><span><b>Three-phase</b><small>Enables 22kW EV charger option</small></span></label>
+          </fieldset>
+          <div class="step-actions"><span></span><button type="button" class="btn btn-primary" data-next>Next: Roof &amp; Site →</button></div>
+        </div>
+
+        <div class="step-panel" data-step="2" hidden>
+          <p class="notice info small" id="ev-skip-note" hidden>EV charger only: roof and array questions are skipped. Just tell us about your switchboard.</p>
+          <div class="roof-only">
+            <fieldset class="choices three">
+              <legend>Roof material</legend>
+              <label class="choice"><input type="radio" name="roof" value="colorbond" checked><span><b>Colorbond / tin</b><small data-price="roof.colorbond.price"></small></span></label>
+              <label class="choice"><input type="radio" name="roof" value="concrete"><span><b>Concrete tile</b><small data-price="roof.concrete.price"></small></span></label>
+              <label class="choice"><input type="radio" name="roof" value="terracotta"><span><b>Terracotta tile</b><small data-price="roof.terracotta.price"></small></span></label>
+              <label class="choice"><input type="radio" name="roof" value="slate"><span><b>Slate</b><small data-price="roof.slate.price"></small></span></label>
+              <label class="choice"><input type="radio" name="roof" value="kliplok"><span><b>Klip-lok</b><small data-price="roof.kliplok.price"></small></span></label>
+              <label class="choice"><input type="radio" name="roof" value="flat"><span><b>Flat roof (tilt frames)</b><small data-price="roof.flat.price"></small></span></label>
+            </fieldset>
+            <fieldset class="choices two">
+              <legend>Storeys</legend>
+              <label class="choice"><input type="radio" name="storeys" value="single" checked><span><b>Single-storey</b><small data-price="storeys.single.price"></small></span></label>
+              <label class="choice"><input type="radio" name="storeys" value="double"><span><b>Double-storey</b><small data-price="storeys.double.price"></small></span></label>
+            </fieldset>
+            <fieldset class="choices three">
+              <legend>Roof pitch</legend>
+              <label class="choice"><input type="radio" name="pitch" value="low" checked><span><b>Under 25°</b><small data-price="pitch.low.price"></small></span></label>
+              <label class="choice"><input type="radio" name="pitch" value="mid"><span><b>25–30°</b><small data-price="pitch.mid.price"></small></span></label>
+              <label class="choice"><input type="radio" name="pitch" value="steep"><span><b>Over 30°</b><small data-price="pitch.steep.price"></small></span></label>
+            </fieldset>
+            <fieldset class="choices three">
+              <legend>Array splits (separate groups of panels)</legend>
+              <label class="choice"><input type="radio" name="splits" value="few" checked><span><b>1–2 splits</b><small data-price="splits.few.price"></small></span></label>
+              <label class="choice"><input type="radio" name="splits" value="three"><span><b>3 splits</b><small data-price="splits.three.price"></small></span></label>
+              <label class="choice"><input type="radio" name="splits" value="four"><span><b>4+ splits</b><small data-price="splits.four.price"></small></span></label>
+            </fieldset>
+          </div>
+          <fieldset class="choices three">
+            <legend>Switchboard condition</legend>
+            <label class="choice"><input type="radio" name="switchboard" value="modern" checked><span><b>Modern, with spare space</b><small data-price="switchboard.modern.price"></small></span></label>
+            <label class="choice"><input type="radio" name="switchboard" value="older"><span><b>Older / upgrade needed</b><small data-price="switchboard.older.price"></small></span></label>
+            <label class="choice"><input type="radio" name="switchboard" value="asbestos"><span><b>Asbestos backing panel</b><small data-price="switchboard.asbestos.price"></small></span></label>
+          </fieldset>
+          <div class="field"><label for="siteNotes">Site notes (optional)</label><textarea id="siteNotes" name="siteNotes" rows="3" placeholder="Shading, access, existing solar, meter location…"></textarea></div>
+          <div class="step-actions"><button type="button" class="btn btn-outline" data-prev>← Back</button><button type="button" class="btn btn-primary" data-next>Next: Add-Ons →</button></div>
+        </div>
+
+        <div class="step-panel" data-step="3" hidden>
+          <fieldset class="choices">
+            <legend>Optional add-ons</legend>
+            <div class="grid cols-2">
+              <label class="checkline"><input type="checkbox" name="addon" value="switchboard"> <span>Full Switchboard Upgrade <small class="muted" data-price="addons.switchboard.price"></small></span></label>
+              <label class="checkline"><input type="checkbox" name="addon" value="asbestos"> <span>Asbestos Meter Panel Removal <small class="muted" data-price="addons.asbestos.price"></small></span></label>
+              <span id="addon-evcharger-wrap"><label class="checkline"><input type="checkbox" name="addon" value="evcharger"> <span>Smart EV Charger <small class="muted" data-price="addons.evcharger.price"></small></span></label></span>
+              <label class="checkline"><input type="checkbox" name="addon" value="backup"> <span>Blackout Backup Gateway <small class="muted" data-price="addons.backup.price"></small></span></label>
+              <label class="checkline"><input type="checkbox" name="addon" value="birdproof"> <span>Solar Bird Proofing <small class="muted" data-price="addons.birdproof.price"></small></span></label>
+              <label class="checkline"><input type="checkbox" name="addon" value="removal"> <span>Old Solar Removal <small class="muted" data-price="addons.removal.price"></small></span></label>
+              <label class="checkline"><input type="checkbox" name="addon" value="bollard"> <span>Battery Protection Bollard <small class="muted" data-price="addons.bollard.price"></small></span></label>
+            </div>
+            <p class="hint small muted">If a switchboard upgrade or asbestos removal was already selected in Step 2, it won't be charged twice.</p>
+          </fieldset>
+          <h3>Photos (optional)</h3>
+          <p class="small muted">Photos help us verify your quote faster. They are resized in your browser for preview.</p>
+          <div class="photo-grid">
+            <div class="photo-slot"><label for="photo-roof">Roof</label><input type="file" id="photo-roof" accept="image/*" data-photo="roof"><img id="preview-roof" alt="Roof photo preview" hidden></div>
+            <div class="photo-slot"><label for="photo-switchboard">Switchboard</label><input type="file" id="photo-switchboard" accept="image/*" data-photo="switchboard"><img id="preview-switchboard" alt="Switchboard photo preview" hidden></div>
+            <div class="photo-slot"><label for="photo-bill">Power bill</label><input type="file" id="photo-bill" accept="image/*" data-photo="bill"><img id="preview-bill" alt="Power bill photo preview" hidden></div>
+          </div>
+          <div class="step-actions"><button type="button" class="btn btn-outline" data-prev>← Back</button><button type="button" class="btn btn-primary" data-next>Next: Contact →</button></div>
+        </div>
+
+        <div class="step-panel" data-step="4" hidden>
+          <div class="field-row two">
+            <div class="field"><label for="name">Full name <span class="req">*</span></label><input type="text" id="name" name="name" autocomplete="name"><p class="error" id="name-error"></p></div>
+            <div class="field"><label for="email">Email <span class="req">*</span></label><input type="email" id="email" name="email" autocomplete="email"><p class="error" id="email-error"></p></div>
+            <div class="field"><label for="phone">Phone <span class="req">*</span></label><input type="tel" id="phone" name="phone" autocomplete="tel"><p class="error" id="phone-error"></p></div>
+            <div class="field"><label for="contactTime">Preferred contact time</label><select id="contactTime" name="contactTime"><option>Any time</option><option>Morning</option><option>Afternoon</option><option>Evening</option></select></div>
+          </div>
+          <label class="checkline"><input type="checkbox" id="consent" name="consent"> <span>I agree to the <a href="privacy.html">Privacy Policy</a> and <a href="terms.html">Terms of Service</a>, and understand quotes and rebates are indicative. <span class="req">*</span></span></label>
+          <p class="error" id="consent-error"></p>
+          <div class="step-actions"><button type="button" class="btn btn-outline" data-prev>← Back</button><button type="submit" class="btn btn-emerald">See My Instant Quote</button></div>
+        </div>
+      </form>
+      <aside class="card summary" aria-live="polite">
+        <h3>Live estimate</h3>
+        <div id="live-summary"></div>
+      </aside>
+    </div>
+    <div id="quote-result" hidden style="margin-top:1rem"></div>
+  </div>
+</section>
+
+<section class="section alt" id="how" aria-labelledby="how-title">
+  <div class="wrap">
+    <div class="section-head"><p class="eyebrow">How TrueGrid works</p><h2 id="how-title">From instant quote to signed-off install</h2></div>
+    <div class="grid cols-4">
+      <div class="card"><span class="num">1</span><h3>Tell us about your home</h3><p>Goal, roof, storeys, pitch, splits and switchboard — the details that change the real price.</p></div>
+      <div class="card"><span class="num">2</span><h3>Get an itemised estimate</h3><p>Recommended system, gross price, STC and battery rebates, surcharges and add-ons, all shown separately.</p></div>
+      <div class="card"><span class="num">3</span><h3>Photo / site verification</h3><p>We check your photos or arrange a site check, then confirm the final price and rebate eligibility.</p></div>
+      <div class="card"><span class="num">4</span><h3>Licensed installation</h3><p>Your job is coordinated with a vetted, independent licensed Victorian REC &amp; SAA-accredited electrician.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="compliance" aria-labelledby="compliance-title">
+  <div class="wrap">
+    <div class="section-head"><p class="eyebrow">Transparent pricing &amp; licensed electrical sign-off</p><h2 id="compliance-title">Clear prices, clear responsibilities</h2></div>
+    <div class="grid cols-2">
+      <div class="card accent">
+        <h3>What TrueGrid Solar &amp; Storage does</h3>
+        <p>TrueGrid Solar &amp; Storage provides quoting, system matching and project coordination for solar, battery, EV charger and off-grid projects. We show base package prices, complexity surcharges and add-ons separately so you can see exactly what you're paying for.</p>
+      </div>
+      <div class="card accent">
+        <h3>Who does the electrical work</h3>
+        <p>All physical electrical, solar, battery and EV charger installations, grid connections and Certificates of Electrical Safety (COES) are completed by independent licensed Victorian REC &amp; SAA-accredited electricians.</p>
       </div>
     </div>
-  </header>
-  <main id="main">
-    <section class="wrap hero" aria-labelledby="title">
+    <p class="notice" style="margin-top:1.2rem"><strong>Indicative pricing:</strong> All prices and rebates shown on this site are indicative and subject to photo/site verification and installation-date eligibility. STC and battery rebate values depend on the date the system is installed.</p>
+  </div>
+</section>
+
+<section class="section alt" id="suburbs" aria-labelledby="suburbs-title">
+  <div class="wrap">
+    <div class="section-head"><p class="eyebrow">Local guides</p><h2 id="suburbs-title">Melbourne suburb solar guides</h2></div>
+    <ul class="suburb-links">
+      <li><a href="solar-point-cook.html">Point Cook (3030)</a></li>
+      <li><a href="solar-hawthorn.html">Hawthorn (3122)</a></li>
+      <li><a href="solar-mornington-peninsula.html">Mornington Peninsula (3931)</a></li>
+      <li><a href="solar-geelong.html">Geelong (3220)</a></li>
+      <li><a href="solar-frankston.html">Frankston (3199)</a></li>
+      <li><a href="solar-craigieburn.html">Craigieburn (3064)</a></li>
+      <li><a href="solar-berwick.html">Berwick (3806)</a></li>
+      <li><a href="solar-altona.html">Altona (3018)</a></li>
+    </ul>
+  </div>
+</section>
+
+<section class="section" id="faq" aria-labelledby="faq-title">
+  <div class="wrap">
+    <div class="section-head"><p class="eyebrow">FAQ</p><h2 id="faq-title">Common questions</h2></div>
+    <div class="faq">
+      <details><summary>Who installs my system?</summary><p>Independent licensed Victorian REC &amp; SAA-accredited electricians carry out all physical electrical, solar, battery and EV charger installation, grid connection and issue the Certificate of Electrical Safety. TrueGrid Solar &amp; Storage handles quoting, system matching and project coordination.</p></details>
+      <details><summary>Why do some roofs cost more?</summary><p>Basic single-storey Colorbond roofs with one or two array splits are our sweet spot. Concrete or terracotta tile, slate, double-storey, steep pitch, multiple splits and switchboard upgrades add labour and materials, so they're shown as itemised surcharges.</p></details>
+      <details><summary>What changes on 1 January 2027?</summary><p>Solar STC deeming drops from 5 years to 4 years, and the Cheaper Home Batteries factor drops from 6.8 to 5.7 STCs per kWh (then 5.0 from 1 April 2027). See our <a href="melbourne-rebates.html">2027 rebates guide</a>.</p></details>
+      <details><summary>Can I get the Solar Victoria $1,400 rebate?</summary><p>Eligible owner-occupiers may receive up to $1,400 off solar PV, plus an optional $1,400 interest-free loan, subject to Solar Victoria criteria and an authorised retailer. We show it separately and don't deduct it automatically.</p></details>
+      <details><summary>Is the instant quote final?</summary><p>No. All prices and rebates are indicative and subject to photo/site verification and installation-date eligibility. Complex or off-grid sites are confirmed after a site check.</p></details>
+      <details><summary>Can I get just an EV charger?</summary><p>Yes. Choose “EV Charger Only” for a 7kW single-phase (about $1,850) or 22kW three-phase (about $2,450) smart charger. No solar STCs apply, and switchboard condition is still checked.</p></details>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
       <div>
-        <p class="eyebrow">Solar &amp; Electrical Trades Company</p>
-        <h1 id="title">TrueGrid Solar &amp; Storage</h1>
-        <p class="lead">Australian solar, battery storage and off-grid energy systems. Our full website is coming soon.</p>
-        <div class="actions">
-          <a class="button" href="#mailing-list">Join the Mailing List</a>
-          <a class="button secondary" href="#about">Discover TrueGrid Solar &amp; Storage</a>
-        </div>
-        <p class="abn">ABN 58 228 905 907</p>
+        <h3>TrueGrid Solar &amp; Storage</h3>
+        <p class="small">Melbourne solar, battery, EV charger and off-grid quoting, system matching and project coordination. ABN 58 228 905 907.</p>
+        <p class="small">Follow us: @truegridsolarandstorage</p>
+        <p class="small">Installations, grid connections and Certificates of Electrical Safety are completed by independent licensed Victorian REC &amp; SAA-accredited electricians.</p>
       </div>
-      <div class="logo-panel">
-        <img src="./logo.svg" alt="TrueGrid Solar &amp; Storage logo" width="380" height="204">
-      </div>
-    </section>
-    <section class="section" id="about" aria-labelledby="about-title">
-      <div class="wrap">
-        <div class="section-head">
-          <p class="eyebrow">Official Coming Soon</p>
-          <h2 id="about-title">Our Energy Focus</h2>
-          <p>TrueGrid Solar &amp; Storage is a solar and electrical trades company focused on Australian solar, battery storage and off-grid energy systems. This is our official placeholder website; service details will be shared here soon.</p>
-        </div>
-        <ul class="cards">
-          <li class="card"><p class="card-tag">Generate</p><h3>Solar</h3><p>Solar energy systems for Australia.</p></li>
-          <li class="card"><p class="card-tag">Store</p><h3>Battery Storage</h3><p>Battery systems that store energy for later use.</p></li>
-          <li class="card"><p class="card-tag">Go Independent</p><h3>Off-Grid Energy</h3><p>Off-grid energy systems for sites away from the grid.</p></li>
+      <div>
+        <h3>Explore</h3>
+        <ul>
+          <li><a href="index.html#quote">Get a Quote</a></li>
+          <li><a href="calculator.html">Savings Calculator</a></li>
+          <li><a href="melbourne-rebates.html">2027 Rebates Guide</a></li>
+          <li><a href="installers.html">For Installers</a></li>
         </ul>
       </div>
-    </section>
-    <section class="wrap mail-wrap" id="mailing-list" aria-labelledby="mail-title">
-      <div class="mail">
-        <div>
-          <h2 id="mail-title">Join the Mailing List</h2>
-          <p>Sign up for news and updates from TrueGrid Solar &amp; Storage.</p>
-        </div>
-        <div>
-          <!--
-            MAILING LIST ENDPOINT: this form is a placeholder and does not send or store emails yet.
-            To start collecting live sign-ups, add ONE free form-service URL as the action (and method="post"), e.g.
-              Formspree:  <form ... action="https://formspree.io/f/YOUR_FORM_ID" method="post">
-              Buttondown: <form ... action="https://buttondown.com/api/emails/embed-subscribe/YOUR_USERNAME" method="post">
-              Mailchimp:  <form ... action="https://YOUR_DC.list-manage.com/subscribe/post?u=YOUR_U&amp;id=YOUR_LIST_ID" method="post">
-            The inline script only shows the placeholder message while the form has no action; once an action is set it submits normally.
-            Keep the email field name="email" for Formspree and Buttondown. For Mailchimp, change the email field name to "EMAIL".
-          -->
-          <form id="mailing-list-form" novalidate>
-            <label for="ml-email">Email address (required)</label>
-            <div class="form-row">
-              <input id="ml-email" name="email" type="email" required autocomplete="email" inputmode="email" placeholder="you@example.com" aria-describedby="ml-note ml-status">
-              <button class="button" type="submit">Join Mailing List</button>
-            </div>
-            <p class="form-note" id="ml-note">This is a placeholder form. Email addresses are not sent or stored yet.</p>
-            <p class="form-status" id="ml-status" role="status" aria-live="polite"></p>
-            <noscript><p class="form-note">Mailing list sign-ups are not available yet.</p></noscript>
-          </form>
-        </div>
+      <div>
+        <h3>Melbourne suburbs</h3>
+        <ul>
+          <li><a href="solar-point-cook.html">Solar Point Cook</a></li>
+          <li><a href="solar-hawthorn.html">Solar Hawthorn</a></li>
+          <li><a href="solar-mornington-peninsula.html">Solar Mornington Peninsula</a></li>
+          <li><a href="solar-geelong.html">Solar Geelong</a></li>
+          <li><a href="solar-frankston.html">Solar Frankston</a></li>
+          <li><a href="solar-craigieburn.html">Solar Craigieburn</a></li>
+          <li><a href="solar-berwick.html">Solar Berwick</a></li>
+          <li><a href="solar-altona.html">Solar Altona</a></li>
+        </ul>
       </div>
-    </section>
-  </main>
-  <footer>
-    <div class="wrap">
-      <p>&copy; 2026 TrueGrid Solar &amp; Storage &middot; ABN 58 228 905 907</p>
-      <p><a href="https://southerncrosswrestling.github.io" target="_blank" rel="noopener">Official Sponsor of Southern Cross Wrestling</a></p>
+      <div>
+        <h3>Legal</h3>
+        <ul>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="terms.html">Terms of Service</a></li>
+        </ul>
+      </div>
     </div>
-  </footer>
-  <script>
-  (function () {
-    "use strict";
-    var form = document.getElementById("mailing-list-form");
-    var input = document.getElementById("ml-email");
-    var status = document.getElementById("ml-status");
-    function show(message, ok) {
-      status.textContent = message;
-      status.className = "form-status " + (ok ? "ok" : "error");
-      input.setAttribute("aria-invalid", ok ? "false" : "true");
-    }
-    input.addEventListener("input", function () {
-      status.textContent = "";
-      status.className = "form-status";
-      input.removeAttribute("aria-invalid");
-    });
-    form.addEventListener("submit", function (e) {
-      var email = String(input.value || "").trim();
-      input.value = email;
-      if (!email) {
-        e.preventDefault();
-        show("Please enter your email address.", false);
-        input.focus();
-        return;
-      }
-      if (!input.validity.valid || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
-        e.preventDefault();
-        show("Please enter a valid email address, like you@example.com.", false);
-        input.focus();
-        return;
-      }
-      var action = (form.getAttribute("action") || "").trim();
-      if (!action || action === "#") {
-        e.preventDefault();
-        show("Your email address is valid, but this is a placeholder form. Your email has not been sent or saved. Please check back when mailing list sign-ups open.", true);
-        form.reset();
-        input.removeAttribute("aria-invalid");
-      }
-    });
-  })();
-  </script>
+    <div class="footer-bottom">
+      <span>© 2026 TrueGrid Solar &amp; Storage · ABN 58 228 905 907 · Melbourne, Victoria</span>
+      <span>All prices and rebates are indicative.</span>
+      <a class="portal" href="admin.html">Operator Portal</a>
+    </div>
+  </div>
+</footer>
+<script src="data.js"></script>
+<script src="app.js"></script>
 </body>
 </html>

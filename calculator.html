@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Melbourne Solar &amp; Battery Savings Calculator | TrueGrid Solar &amp; Storage</title>
+<meta name="description" content="Estimate Melbourne solar and battery savings, compare 2026 vs 2027 rebate impacts, net price and payback, then lock in an indicative quote with TrueGrid Solar &amp; Storage.">
+<link rel="canonical" href="https://truegridsolar.github.io/calculator.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="TrueGrid Solar &amp; Storage">
+<meta property="og:title" content="Melbourne Solar &amp; Battery Savings Calculator | TrueGrid Solar &amp; Storage">
+<meta property="og:description" content="Estimate Melbourne solar and battery savings, compare 2026 vs 2027 rebate impacts, net price and payback, then lock in an indicative quote with TrueGrid Solar &amp; Storage.">
+<meta property="og:url" content="https://truegridsolar.github.io/calculator.html">
+<meta property="og:image" content="https://truegridsolar.github.io/logo.svg">
+<meta property="og:locale" content="en_AU">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0f172a">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="logo.svg" alt="" width="40" height="22"><span>TrueGrid <em>Solar &amp; Storage</em></span></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu">☰</button>
+    <nav class="nav" id="site-nav" aria-label="Main">
+      <a class="cta" href="index.html#quote">Get a Quote</a>
+      <a href="calculator.html" aria-current="page">Calculator</a>
+      <a href="melbourne-rebates.html">2027 Rebates</a>
+      <a href="installers.html">For Installers</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<section class="page-hero"><div class="wrap">
+  <p class="eyebrow">Calculator</p>
+  <h1>Melbourne solar &amp; battery savings calculator</h1>
+  <p class="lead">Adjust your bill, goal and roof type to see indicative savings, the 2026 vs 2027 rebate difference, net price and payback.</p>
+</div></section>
+<section class="section" id="calculator"><div class="wrap calc-grid">
+  <form class="card" onsubmit="return false">
+    <div class="field"><label for="calc-bill">Quarterly electricity bill: <span class="range-val" id="calc-bill-val">$550</span></label><input type="range" id="calc-bill" min="100" max="2000" step="10" value="550"></div>
+    <div class="field"><label for="calc-postcode">Postcode</label><input type="text" id="calc-postcode" inputmode="numeric" maxlength="4" value="3000"></div>
+    <div class="field"><label for="calc-goal">System goal</label><select id="calc-goal">
+      <option value="solar">Solar Only</option><option value="solarbattery">Solar + Battery</option><option value="batteryaddon">Battery Add-On</option><option value="offgrid">Off-Grid &amp; Rural Kit</option><option value="ev">EV Charger Only</option>
+    </select></div>
+    <div class="field"><label for="calc-roof">Roof type</label><select id="calc-roof">
+      <option value="colorbond">Colorbond / tin ($0)</option><option value="concrete">Concrete tile (+$550)</option><option value="terracotta">Terracotta tile (+$950)</option><option value="slate">Slate (+$1,500)</option><option value="kliplok">Klip-lok (+$350)</option><option value="flat">Flat roof tilt frames (+$900)</option>
+    </select></div>
+    <div class="field"><label for="calc-phase">Electricity supply</label><select id="calc-phase"><option value="single">Single-phase</option><option value="three">Three-phase</option></select></div>
+    <p class="small muted">Assumes a basic single-storey roof with a modern switchboard. The full quote builder adds storeys, pitch, splits, switchboard and add-ons.</p>
+  </form>
+  <div class="card" id="calc-results" aria-live="polite"></div>
+</div></section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>TrueGrid Solar &amp; Storage</h3>
+        <p class="small">Melbourne solar, battery, EV charger and off-grid quoting, system matching and project coordination. ABN 58 228 905 907.</p>
+        <p class="small">Follow us: @truegridsolarandstorage</p>
+        <p class="small">Installations, grid connections and Certificates of Electrical Safety are completed by independent licensed Victorian REC &amp; SAA-accredited electricians.</p>
+      </div>
+      <div>
+        <h3>Explore</h3>
+        <ul>
+          <li><a href="index.html#quote">Get a Quote</a></li>
+          <li><a href="calculator.html">Savings Calculator</a></li>
+          <li><a href="melbourne-rebates.html">2027 Rebates Guide</a></li>
+          <li><a href="installers.html">For Installers</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Melbourne suburbs</h3>
+        <ul>
+          <li><a href="solar-point-cook.html">Solar Point Cook</a></li>
+          <li><a href="solar-hawthorn.html">Solar Hawthorn</a></li>
+          <li><a href="solar-mornington-peninsula.html">Solar Mornington Peninsula</a></li>
+          <li><a href="solar-geelong.html">Solar Geelong</a></li>
+          <li><a href="solar-frankston.html">Solar Frankston</a></li>
+          <li><a href="solar-craigieburn.html">Solar Craigieburn</a></li>
+          <li><a href="solar-berwick.html">Solar Berwick</a></li>
+          <li><a href="solar-altona.html">Solar Altona</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Legal</h3>
+        <ul>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="terms.html">Terms of Service</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 TrueGrid Solar &amp; Storage · ABN 58 228 905 907 · Melbourne, Victoria</span>
+      <span>All prices and rebates are indicative.</span>
+      <a class="portal" href="admin.html">Operator Portal</a>
+    </div>
+  </div>
+</footer>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
